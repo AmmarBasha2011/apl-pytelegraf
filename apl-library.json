@@ -1,20 +1,20 @@
 {
-  "name": "pytelegraf",
-  "package": "pytelegraf",
-  "version": "1.0.0",
-  "title": "مكتبة pytelegraf — مكتبة telegraf للغة APL للغة APL",
-  "description": "مكتبة telegraf للغة APL. كلمات عربية للغة APL تلف حزمة telegraf.",
-  "entry": "pytelegraf_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytelegraf"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytelegraf"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytelegraf"
+ "name": "pytelegraf",
+ "package": "pytelegraf",
+ "version": "1.0.0",
+ "title": "مكتبة pytelegraf للغة APL",
+ "description": "مكتبة telegraf للغة APL. كلمات عربية للغة APL تلف حزمة telegraf.",
+ "entry": "pytelegraf_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytelegraf"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytelegraf"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytelegraf"
 }
